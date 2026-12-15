@@ -248,7 +248,7 @@ def initialize_app_logging() -> None:
 
     # Temporarily setup logging with defaults until we can get configuration from the user.
     _level = twiggy.levels.WARNING
-    if os.environ.get("ANTSIBULL_EARLY_DEBUG", ""):
+    if os.environ.get("ANTSIBULL_EARLY_DEBUG"):
         _level = twiggy.levels.DEBUG
     twiggy.quick_setup(min_level=_level)
 
