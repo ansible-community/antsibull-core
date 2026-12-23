@@ -4,6 +4,26 @@ antsibull-core Release Notes
 
 .. contents:: Topics
 
+v3.7.0
+======
+
+Release Summary
+---------------
+
+Feature/maintenance release.
+
+Minor Changes
+-------------
+
+- Use new Pydantic validation feature when linting collection metadata if available (https://github.com/ansible-community/antsibull-core/pull/205).
+
+Bugfixes
+--------
+
+- Declare support for Python 3.15 (https://github.com/ansible-community/antsibull-core/pull/209).
+- Improve Pydantic field validators for logging configuration (https://github.com/ansible-community/antsibull-core/pull/210).
+- Replace internal extras with PEP735 dependency groups. This has no effect on users, unless you for some reason used one of these internal, undocumented extras (https://github.com/ansible-community/antsibull-core/pull/216).
+
 v3.6.0
 ======
 

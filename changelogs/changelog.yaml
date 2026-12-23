@@ -405,3 +405,22 @@ releases:
       - 202-ansible-core-version-extraction.yml
       - 3.6.0.yml
     release_date: '2026-07-18'
+  3.7.0:
+    changes:
+      bugfixes:
+        - Declare support for Python 3.15 (https://github.com/ansible-community/antsibull-core/pull/209).
+        - Improve Pydantic field validators for logging configuration (https://github.com/ansible-community/antsibull-core/pull/210).
+        - Replace internal extras with PEP735 dependency groups. This has no effect
+          on users, unless you for some reason used one of these internal, undocumented
+          extras (https://github.com/ansible-community/antsibull-core/pull/216).
+      minor_changes:
+        - Use new Pydantic validation feature when linting collection metadata if
+          available (https://github.com/ansible-community/antsibull-core/pull/205).
+      release_summary: Feature/maintenance release.
+    fragments:
+      - 205-pydantic.yml
+      - 210-pydantic.yml
+      - 3.7.0.yml
+      - dep-groups.yml
+      - python315.yml
+    release_date: '2026-12-23'
