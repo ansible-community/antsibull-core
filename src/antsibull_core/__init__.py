@@ -9,6 +9,6 @@ Shared code used by tools for building the Ansible distribution
 
 from __future__ import annotations
 
-__version__ = "3.6.0.post0"
+__version__ = "3.7.0"
 
 __all__ = ("__version__",)
